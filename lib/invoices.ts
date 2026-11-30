@@ -83,6 +83,15 @@ export const invoices: Record<string, Invoice> = {
     dueDate: "November 24, 2026",
   },
 
+  "mousieco-nov30dec6-2026": {
+    id: "mousieco-nov30dec6-2026",
+    email: "mousieco@outlook.com",
+    name: "Mousie Co",
+    description: "Weekly Booth Fee — November 30 – December 6, 2026",
+    amountCents: 85000,
+    dueDate: "November 29, 2026",
+  },
+
   "yuehu-june-2026": {
     id: "yuehu-june-2026",
     email: "yuehu@ydimension.co",
