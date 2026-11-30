@@ -101,7 +101,7 @@ export const invoices: Record<string, Invoice> = {
     dueDate: "November 29, 2026",
     lineItems: [
       { label: "Weekly Booth Fee — Nov 30–Dec 6, 2026", amountCents: 50000 },
-      { label: "Remaining balance (due at load-in)", amountCents: 25000, deduction: true },
+      { label: "Remaining balance (due December 4)", amountCents: 25000, deduction: true },
     ],
   },
 
