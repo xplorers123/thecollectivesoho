@@ -78,6 +78,25 @@ export default function Apply() {
         </div>
       </section>
 
+      {/* Foot traffic stats */}
+      <section className="border-b border-border bg-foreground px-6 py-16 text-white">
+        <div className="mx-auto max-w-5xl">
+          <p className="mb-10 text-xs uppercase tracking-[0.3em] text-white/50">Daily foot traffic · 435 Broadway</p>
+          <div className="grid gap-10 sm:grid-cols-2">
+            <div className="border-t border-white/20 pt-8">
+              <p className="text-5xl font-medium tracking-tight sm:text-6xl">300–500</p>
+              <p className="mt-3 text-base text-white/60">visitors per day</p>
+              <p className="mt-2 text-sm uppercase tracking-widest text-white/40">Monday – Thursday</p>
+            </div>
+            <div className="border-t border-white/20 pt-8">
+              <p className="text-5xl font-medium tracking-tight sm:text-6xl">800–1,000+</p>
+              <p className="mt-3 text-base text-white/60">visitors per day</p>
+              <p className="mt-2 text-sm uppercase tracking-widest text-white/40">Friday – Sunday</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Why sell with us */}
       <section className="bg-background px-6 py-24">
         <div className="mx-auto max-w-5xl">
