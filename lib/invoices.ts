@@ -864,14 +864,15 @@ export const invoices: Record<string, Invoice> = {
     amountCents: 149333,
     dueDate: "November 12, 2026",
   },
-  // December 2026 — holiday rates (+10%; consignment BangBang/Bryan at $2,500)
-  "hunchstudio-dec-2026": { id: "hunchstudio-dec-2026", email: "alejitalala@gmail.com", name: "Hunch Studio", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 401500, dueDate: "December 1, 2026" },
+  // December 2026 — rates set per vendor by Lou; Admirable Jewelry paid in full ($3,630)
+  "hunchstudio-dec-2026": { id: "hunchstudio-dec-2026", email: "alejitalala@gmail.com", name: "Hunch Studio", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 365000, dueDate: "December 1, 2026" },
   "beautelier-dec-2026": { id: "beautelier-dec-2026", email: "info@beautelierus.com", name: "Beautelier", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 385000, dueDate: "December 1, 2026" },
   "savageanchor-dec-2026": { id: "savageanchor-dec-2026", email: "info@savageanchor.com", name: "Savage Anchor", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 374000, dueDate: "December 1, 2026" },
-  "aromademerrie-dec-2026": { id: "aromademerrie-dec-2026", email: "info@aromademerrie.com", name: "Aroma de Merrie", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 363000, dueDate: "December 1, 2026" },
+  "aromademerrie-dec-2026": { id: "aromademerrie-dec-2026", email: "info@aromademerrie.com", name: "Aroma de Merrie", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 330000, dueDate: "December 1, 2026" },
   "admirablejewelry-dec-2026": { id: "admirablejewelry-dec-2026", email: "admirablejewels@gmail.com", name: "Admirable Jewelry", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 363000, dueDate: "December 1, 2026" },
-  "natalia-dec-2026": { id: "natalia-dec-2026", email: "nataliajingjing55@yahoo.com", name: "Natalia", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 352000, dueDate: "December 1, 2026" },
+  "natalia-dec-2026": { id: "natalia-dec-2026", email: "nataliajingjing55@yahoo.com", name: "Natalia", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 320000, dueDate: "December 1, 2026" },
   "marina-dec-2026": { id: "marina-dec-2026", email: "marinamatia@hotmail.com", name: "Marina", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 330000, dueDate: "December 1, 2026" },
-  "bangbang-dec-2026": { id: "bangbang-dec-2026", email: "erenarina@gmail.com", name: "BangBang Co", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 250000, dueDate: "December 1, 2026" },
+  "bangbang-dec-2026": { id: "bangbang-dec-2026", email: "erenarina@gmail.com", name: "BangBang Co", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 200000, dueDate: "December 1, 2026" },
   "bryancordova-dec-2026": { id: "bryancordova-dec-2026", email: "bcdesigndrawing@gmail.com", name: "Bryan Cordova", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 250000, dueDate: "December 1, 2026" },
+  "frgmnt-dec-2026": { id: "frgmnt-dec-2026", email: "ed@frgmntfoto.com", name: "Ed (FRGMNT)", description: "Monthly Booth Fee — December 1–31, 2026", amountCents: 170000, dueDate: "December 1, 2026" },
 };
