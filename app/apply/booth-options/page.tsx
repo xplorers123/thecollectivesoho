@@ -139,8 +139,7 @@ export default function BoothOptions() {
           <div className="mb-10 border border-gold/60 bg-cream px-6 py-5">
             <p className="eyebrow flex items-center gap-3 text-evergreen"><span className="text-gold" aria-hidden>✦</span> Holiday Season · Dec 1 – 31</p>
             <p className="mt-2 text-sm leading-relaxed text-muted">
-              Booth rates change for the holiday season. Regular pricing (through November 30) is shown first on each
-              package below, followed by holiday season pricing for bookings from December 1 through December 31.
+              Holiday season pricing is in effect for all bookings through December 31.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -168,25 +167,13 @@ export default function BoothOptions() {
                   </span>
                 </div>
 
-                <p className={`text-xs uppercase tracking-widest mb-1 ${tier.featured ? "text-white/50" : "text-muted"}`}>Through Nov 30 · Starting at</p>
+                <p className={`text-xs uppercase tracking-widest mb-1 ${tier.featured ? "text-white/50" : "text-muted"}`}>Holiday Season · Starting at</p>
                 <p className="text-4xl font-medium">
-                  {tier.price}
+                  {tier.holidayPrice}
                   <span className={`text-sm font-normal ml-1 ${tier.featured ? "text-white/60" : "text-muted"}`}>
                     {tier.period}
                   </span>
                 </p>
-
-                <div className={`mt-4 border-t pt-4 ${tier.featured ? "border-white/20" : "border-border"}`}>
-                  <p className={`text-xs uppercase tracking-widest mb-1 ${tier.featured ? "text-white/50" : "text-muted"}`}>
-                    Holiday Season · Dec 1 – 31
-                  </p>
-                  <p className="text-2xl font-medium">
-                    {tier.holidayPrice}
-                    <span className={`text-sm font-normal ml-1 ${tier.featured ? "text-white/60" : "text-muted"}`}>
-                      {tier.period}
-                    </span>
-                  </p>
-                </div>
 
                 <p className={`mt-3 text-xs uppercase tracking-widest ${tier.featured ? "text-white/60" : "text-muted"}`}>
                   {tier.days}
