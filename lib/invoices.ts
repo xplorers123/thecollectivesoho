@@ -880,4 +880,5 @@ export const invoices: Record<string, Invoice> = {
   "mxtur-dec21-2026": { id: "mxtur-dec21-2026", email: "mxtur@mxturhandmade.com", name: "Mxtur", description: "Booth Fee — December 21–31, 2026", amountCents: 85000, dueDate: "December 4, 2026" },
   "linkedbylolly-dec14-2026": { id: "linkedbylolly-dec14-2026", email: "linkedbylolly@gmail.com", name: "Linked by Lolly", description: "Weekday Booth Fee — December 14–18, 2026", amountCents: 50000, dueDate: "December 5, 2026" },
   "sippyscloset-nov30dec6-balance-2026": { id: "sippyscloset-nov30dec6-balance-2026", email: "styledby@sippyscloset.com", name: "Sophia", description: "Weekly Booth Fee — November 30 – December 6, 2026 · Remaining Balance ($250 of $500)", amountCents: 25000, dueDate: "December 4, 2026" },
+  "nicolelauren-dec8-11-deposit-2026": { id: "nicolelauren-dec8-11-deposit-2026", email: "nicolealauren@myyahoo.com", name: "Nicole", description: "Booth Fee — December 8–11, 2026 · Deposit ($100 of $400)", amountCents: 10000, dueDate: "December 7, 2026" },
 };
