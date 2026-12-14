@@ -107,7 +107,7 @@ export const invoices: Record<string, Invoice> = {
     name: "Mousie Co",
     description: "Weekly Booth Fee — December 14–20, 2026",
     amountCents: 85000,
-    dueDate: "December 15, 2026",
+    dueDate: "December 14, 2026",
   },
 
   "sippyscloset-nov30dec6-2026": {
